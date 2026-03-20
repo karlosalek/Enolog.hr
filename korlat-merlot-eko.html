@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="Images/wine.png">
+        <link rel="stylesheet" href="Styles/header.css">
+        <link rel="stylesheet" href="Styles/blog-article.css">
+        <link rel="stylesheet" href="Styles/footer.css">
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+        </style>
+    </head>
+    <body>
+        <nav>
+            <div class="header-left-section">
+                    <a href="index.html"><img class="logo-image" src="Images/Logo.png"></a>
+                </div>
+                <div class="header-middle-section">
+                    <a href="about-us.html"><button class="navbar-button">O nama</button></a>
+                    <a href="sorts.html"><button class="navbar-button" >Sorte</button></a>
+                    <a href="shop.html"><button class="navbar-button">Shop</button></a>
+                    <a href="kontakt.html"><button class="navbar-button">Kontakt</button></a>
+                </div>
+                <div class="header-right-section">
+                    <a class="login" href="login-page.html">Prijava</a>
+                    <img class="profile-logo" src="Images/profile-icon.png">
+                </div>
+        </nav>
+        <div class="dropdown">
+            <img src="Images/hamburger-drop-removebg-preview.png" onclick="
+                    displayDropdownMenu();
+                ">
+            <div class="content">
+            </div>
+        </div>
+        <main>
+            <article class="article">
+                <span class="article-theme-tag">VINO MJESECA</span>
+                <h1>Vino mjeseca : Korlat Merlot EKO - jedinstven po svemu</h1>
+                <p class="top-description">PIŠE: <span class="author-name">VINKA VINIĆ</span> &nbsp; &nbsp; &nbsp; /&nbsp; &nbsp; &nbsp; 23. RUJNA 2021. &nbsp; &nbsp; &nbsp; / &nbsp; &nbsp; &nbsp;~2 MIN</p>
+                <p class="text"><span class="first-letter">K</span>orlat Merlot EKO je vino koje se odlikuje
+                                                                   izuzetnim potencijalom, zahvaljujući posebnom terroiru Korlata.
+                                                                   Mikroklimatski uvjeti ovog položaja, uz minimalnu intervenciju 
+                                                                   vinogradara, omogućuju optimalan rast loze i proizvodnju grožđa 
+                                                                   koje daje iznimnu kvalitetu vina. Merlot EKO je tamno crvene boje, 
+                                                                   njegovo bogatstvo i snažna struktura dolaze do izražaja kroz arome 
+                                                                   zrelog crvenog voća poput trešnje i maline, uz diskretne začinske
+                                                                   note. Odležavanje u hrastovim bačvama dodatno harmonizira ove arome, 
+                                                                   stvarajući vino s dugotrajnim, bogatim okusom i ravnomjernom svježinom. 
+                                                                   Mehanički zreli tanini doprinose njegovoj glatkoj teksturi, što čini 
+                                                                   ovo vino savršenim za ponovna uživanja.
+                </p>
+                <img style="max-width: 100%;" src="Images/merlot-eko.jpg" alt="Korlat-Merlot-EKO" alt="Korlat-Merlot-EKO-bottle">
+                <p class="text">
+                    Poslužuje se uz profinjeni zreli sir, tjesteninu ala pesto genovese, plemenitu ribu s gradela, 
+                    pečena pačja prsa, svinjske kotlete, steakove, tuna steakove, janjeće kotlete, divljač, ali i 
+                    deserte od tamne čokolade.
+                </p>
+                
+
+                <img style="max-width: 100%;"  src="Images/Korlat-Merlot-Eko-slika-hrane-skoko.jpg" alt="Korlat-Merlot-EKO-food-pairing">        
+            </article>
+        </main>
+        <footer class="footer">
+            <img class="footer-logo" src="Images/logo.png">
+            <a href="about-us.html" class="footer-links-caption">O nama</a>
+            <a href="sorts.html" class="footer-links-caption">Sorte</a>
+            <a href="shop.html" class="footer-links-caption">Shop</a>
+            <div class="footer-themes">
+                <p>Teme</p>
+                <a href="korlat-merlot-eko.html" style="text-decoration: none ;">Vino mjeseca</a>
+            </div>
+            <div class="footer-themes">
+                <p>Kontakt</p>
+                <a style="color: rgb(228, 225, 225);">karlo.salek@gmail.com</a>
+                <a style="color: rgb(228, 225, 225);">Karlo Šalek, 2026.</a>
+            </div>
+        </footer>
+        <script src="Data/login-data.js"></script>
+        <script src="Scripts/navbar.js"></script>
+    </body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="Images/wine.png">
+        <link rel="stylesheet" href="Styles/header.css">
+        <link rel="stylesheet" href="Styles/footer.css">
+        <link rel="stylesheet" href="Styles/login.css">
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+        </style>
+    </head>
+    <body>
+        <nav>
+            <div class="header-left-section">
+                    <a href="index.html"><img class="logo-image" src="Images/Logo.png"></a>
+                </div>
+                <div class="header-middle-section">
+                    <a href="about-us.html"><button class="navbar-button">O nama</button></a>
+                    <a href="sorts.html"><button class="navbar-button" >Sorte</button></a>
+                    <a href="shop.html"><button class="navbar-button">Shop</button></a>
+                    <a href="kontakt.html"><button class="navbar-button">Kontakt</button></a>
+                </div>
+                <div class="header-right-section">
+                    <a class="login" href="login-page.html">Prijava</a>
+                    <img class="profile-logo" src="Images/profile-icon.png">
+                </div>
+        </nav>
+        <div class="dropdown">
+            <img src="Images/hamburger-drop-removebg-preview.png" onclick="
+                    displayDropdownMenu();
+                ">
+            <div class="content">
+            </div>
+        </div>
+        <main>
+            <form id="registerForm">
+                <div class="login-box">
+                    <div class="logo-images">
+                        <img src="Images/wine.png">
+                        <img src="Images/logo-cropped.PNG">
+                    </div>
+                    <h1>Registracija</h1>
+                    <h4>Unesite podatke za registraciju</h4>
+                    <p>Ime</p>
+                    <input type="text" placeholder="Name" id="name" required>
+                    <p>Prezime</p>
+                    <input type="text" placeholder="Prezime" id="surname" required>
+                    <p>Mail adresa</p>
+                    <input type="email" placeholder="example@domain" id="email" required>
+                    <div class="business-subject">
+                        <p>Poslovni subjekt</p>
+                        <input type="checkbox" id="business">
+                    </div>
+                    <p>Lozinka</p>
+                    <input type="password" placeholder="Lozinka" id="password" minlength="6" required>
+                    <button id="submit" type="submit">Registracija</button>
+                    <p>Imate već postojeći račun ? <a href="login-page.html">Prijavite se</a></p>
+                </div>
+            </form>
+        </main>  
+        <footer class="footer">
+            <img class="footer-logo" src="Images/logo.png">
+            <a class="footer-links-caption">O nama</a>
+            <a class="footer-links-caption">Sorte</a>
+            <a class="footer-links-caption">O nama</a>
+            <a class="footer-links-caption">Shop</a>
+            <div class="footer-themes">
+                <p>Teme</p>
+                <a href="korlat-merlot-eko.html" style="text-decoration: none ;">Vino mjeseca</a>
+            </div>
+            <div class="footer-themes">
+                <p>Kontakt</p>
+                <a style="color: rgb(228, 225, 225);">karlo.salek@gmail.com</a>
+                <a style="color: rgb(228, 225, 225);">Karlo Šalek, 2026.</a>
+            </div>
+        </footer> 
+        <script type="module" src="Scripts/register.js" defer></script>
+        <script type="module" src="Scripts/cart.js"></script>
+        <script src="Data/login-data.js"></script>
+        <script src="Scripts/navbar.js"></script>
+    </body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="Images/wine.png">
+        <link rel="stylesheet" href="Styles/header.css">
+        <link rel="stylesheet" href="Styles/blog-article.css">
+        <link rel="stylesheet" href="Styles/footer.css">
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+        </style>
+    </head>
+    <body>
+        <nav>
+            <div class="header-left-section">
+                    <a href="index.html"><img class="logo-image" src="Images/Logo.png"></a>
+                </div>
+                <div class="header-middle-section">
+                    <a href="about-us.html"><button class="navbar-button">O nama</button></a>
+                    <a href="sorts.html"><button class="navbar-button" >Sorte</button></a>
+                    <a href="shop.html"><button class="navbar-button">Shop</button></a>
+                    <a href="kontakt.html"><button class="navbar-button">Kontakt</button></a>
+                </div>
+                <div class="header-right-section">
+                    <a class="login" href="login-page.html">Prijava</a>
+                    <img class="profile-logo" src="Images/profile-icon.png">
+                </div>
+        </nav>
+        <div class="dropdown">
+            <img src="Images/hamburger-drop-removebg-preview.png" onclick="
+                    displayDropdownMenu();
+                ">
+            <div class="content">
+            </div>
+        </div>
+        <main>
+            <article class="article">
+                <span class="article-theme-tag">POSJET VINARIJI</span>
+                <h1>Posjetili smo: Vlado Krauthaker, otac moderne graševine</h1>
+                <p class="top-description">PIŠE: <span class="author-name">VINKA VINIĆ</span> &nbsp; &nbsp; &nbsp; /&nbsp; &nbsp; &nbsp; 23. RUJNA 2021. &nbsp; &nbsp; &nbsp; / &nbsp; &nbsp; &nbsp;~2 MIN</p>
+                <p class="text"><span class="first-letter">J</span>edan od najuspješnijih hrvatskih vinara, inženjer agronomije
+                                                                    i enolog Vlado Krauthaker, slavonski Međimurac, vlasnik je 
+                                                                    Vinogradarstva i podrumarstva Krauthaker. Pri njegovu osnutku
+                                                                     1992. imao je jedan hektar nasada vinove loze, a od 2010. 
+                                                                    godine posjeduje 29 hektara. Još 55 hektara rabi kroz 
+                                                                    kooperaciju s privatnim proizvođačima.
+                                                                    Vina Krauthaker cijenjena su na području cijele Hrvatske, 
+                                                                    a na svoje vinske karte uvstili su ih i mnogi poznati svjetski 
+                                                                    restorani. Četvrtinu proizvodnje proda na svjetskom tržištu, 
+                                                                    izvozi u 17 zemalja - SAD, Englesku, Njemačku, Švedsku, Češku, 
+                                                                    Švicarsku, Rusiju, Srbiju, BiH, Crnu Goru, Australiju, Sloveniju, 
+                                                                    Austriju, Francusku, Belgiju, Luksemburg i Nizozemsku.
+                </p>
+                <img style="max-width: 100%;" src="Images/krauthaker-vlado-konj.jpg" alt="Vlado Krauthaker">
+                <p class="text">
+                    Vlado  Krauthaker 2019. je godine proglašen najvažnijim hrvatskim vinarom, dobio je dvije zlatne medalje na 
+                    Decanteru, vina mu se odlično prodaju i nikome ne pada napamet reći ni jednu riječ protiv njega. Krauthaker 
+                    svejedno nije zadovoljan. Čovjek koji je prije četvrt stoljeća oblikovao modernu graševinu, onakvu kakvu je 
+                    poznajemo danas, još je prepun strasti i želje da dokaže što se sve može napraviti s dobrim grožđem u samom 
+                    srcu Slavonije. 
+                </p>
+                <p class="quote"><span class="quotation-mark">"</span>Za sad graševina nema domovine, ne zna se odakle je točno porijeklom. Ali kod nas ju smatramo 
+                                                                        našom autohtonom sortom kao što Istra može reći da je malvazija njihova. <span class="quotation-mark">"</span>
+                </p>
+                <p class="quote-author">-Vlado Krauthaker</p>
+                <p class="text">
+                    Standardizacija graševine, onakve kakvu je danas poznajemo, Krauthakerova je povijesna zasluga za slavonsko 
+                    baranjsku i hrvatsku vinsku industriju. Onda je Vlado Krauthaker, čovjek s kojim satima možete razgovarati o 
+                    najdetaljnijim sitnicama u proizvodnji vina, krenuo dalje, pa je stigao jako daleko.
+                    Činjenica da je stalno pomalo nezadovoljan prirodni je pokretač Krauthakerovih inovacija. 
+                    Sasvim se rijetko susreće patrijarha koji stalno želi mijenjati sustav i kriterije kojima dominira. Ta je vrsta 
+                    vitalnosti, intelektualnog poštenja i znatiželje, Krauthakerov su najjači argument. 
+                </p>
+
+                <img style="max-width: 100%;"  src="Images/vlado-martina-krauthaker.jpg" alt="Vlado i Martina Krauthaker">        
+            </article>
+        </main>
+        <footer class="footer">
+            <img class="footer-logo" src="Images/logo.png">
+            <a href="about-us.html" class="footer-links-caption">O nama</a>
+            <a href="sorts.html" class="footer-links-caption">Sorte</a>
+            <a href="shop.html" class="footer-links-caption">Shop</a>
+            <div class="footer-themes">
+                <p>Teme</p>
+                <a href="korlat-merlot-eko.html" style="text-decoration: none ;">Vino mjeseca</a>
+            </div>
+            <div class="footer-themes">
+                <p>Kontakt</p>
+                <a style="color: rgb(228, 225, 225);">karlo.salek@gmail.com</a>
+                <a style="color: rgb(228, 225, 225);">Karlo Šalek, 2026.</a>
+            </div>
+        </footer>
+        <script src="Data/login-data.js"></script>
+        <script src="Scripts/navbar.js"></script>
+    </body>
+</html>

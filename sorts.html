@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="Images/wine.png">
+        <link rel="stylesheet" href="Styles/header.css">
+        <link rel="stylesheet" href="Styles/sorts.css">
+        <link rel="stylesheet" href="Styles/footer.css">
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+        </style>
+    </head>
+    <body>
+        <nav>
+            <div class="header-left-section">
+                    <a href="index.html"><img class="logo-image" src="Images/Logo.png"></a>
+                </div>
+                <div class="header-middle-section">
+                    <a href="about-us.html"><button class="navbar-button">O nama</button></a>
+                    <a href="sorts.html"><button class="navbar-button" >Sorte</button></a>
+                    <a href="shop.html"><button class="navbar-button">Shop</button></a>
+                    <a href="kontakt.html"><button class="navbar-button">Kontakt</button></a>
+                </div>
+                <div class="header-right-section">
+                    <a class="login" href="login-page.html">Prijava</a>
+                    <img class="profile-logo" src="Images/profile-icon.png">
+                </div>
+        </nav>  
+        <div class="dropdown">
+            <img src="Images/hamburger-drop-removebg-preview.png" onclick="
+                    displayDropdownMenu();
+                ">
+            <div class="content">
+            </div>
+        </div>
+        <main>
+            <div class="sorts-display">
+                <div class="sort-block js-scroll-to-white">
+                    <div class="background-circle-white"></div>
+                    <img src="Images/wine-illustrations-whte-removebg-preview.png">
+                    <a class="link-white">Bijela vina</a>
+                </div>
+                <div class="sort-block js-scroll-to-red">
+                    <div class="background-circle-red"></div>
+                    <img src="Images/wine-illustrations-red-removebg-preview.png">
+                    <a class="link-red">Crvena vina</a>
+                </div>
+                <div class="sort-block js-scroll-to-rose">
+                    <div class="background-circle-rose"></div>
+                    <img src="Images/rose-watercolor.png">
+                    <a class="link-rose">Rose</a>
+                </div>
+                <div class="sort-block js-scroll-to-sparkling">
+                    <div class="background-circle-sparkling"></div>
+                    <img src="Images/wine-illustrations-sparkling-removebg-preview.png">
+                    <a class="link-sparkling">Pjenušava vina</a>
+                </div>
+                <div class="sort-block js-scroll-to-dessert">
+                    <div class="background-circle-dessert"></div>
+                    <img src="Images/wine-illustrations-sweet-removebg-preview.png">
+                    <a class="link-dessert">Desertna vina</a>
+                </div>
+            </div>
+            <div class="wine-box wine-box-white">
+                <img style="flex: 1;" src="Images/wine-illustrations-whte-removebg-preview.png">
+                <div class="details">
+                    <h1>Bijela vina</h1>
+                    <p>
+                        Bijelo vino je svježe i lagano vino, najčešće slamnatožute do zlatnožute boje, 
+                        s izraženim voćnim i cvjetnim aromama poput jabuke, kruške, citrusa ili bijelog cvijeća. 
+                        Karakterizira ga ugodna i osvježavajuća kiselost koja mu daje živost i pitkost. Okus mu je čist, 
+                        skladan i elegantan, s blagim do umjerenim tijelom te ugodnim završetkom. Idealno se poslužuje rashlađeno, a izvrsno se slaže s ribom,
+                        plodovima mora, bijelim mesom, laganim umacima i svježim sirevima.
+                    </p>
+                </div>
+            </div>
+            <div class="best-sellers best-sellers-white">
+                <h2>Bijela vina iz naše ponude</h2>
+                <div class="best-sellers-grid">
+                    <div class="best-sellers-card">
+                        <img src="Images/krauthhaker-zelenac.png">
+                        <div class="wine-description wine-description-white">
+                            <h3>Krauthaker</h3>
+                            <p class="wine-name">Zelenac</p>
+                            <p class="wine-abv-vol wine-abv-vol-white">0.75 L • 13.5 % VOL.</p>
+                            <p class="wine-price">CIJENA: 12.99 € </p>
+                            <button class="button button-white" onclick="
+                            if(isLoggedIn()) incrementQuantity('Zelenac');
+                            ">DODAJ U KOŠARICU</button>
+                        </div>
+                    </div>
+                    <div class="best-sellers-card">
+                        <img src="Images/kraljevina-DJ8IE14a-removebg-preview.png">
+                        <div class="wine-description wine-description-white">
+                            <h3>Gregorić</h3>
+                            <p class="wine-name">Kraljevina Dišeča</p>
+                            <p class="wine-abv-vol wine-abv-vol-white">0.75 L • 13.5 % VOL.</p>
+                            <p class="wine-price">Cijena: 8.00 €</p>
+                            <button class="button button-white"onclick="
+                            if(isLoggedIn()) incrementQuantity('Kraljevina Dišeča');
+                            ">DODAJ U KOŠARICU</button>
+                        </div>
+                    </div>
+                    <div class="best-sellers-card">
+                        <img src="Images/Graševina-Mitrovac.png">
+                        <div class="wine-description wine-description-white">
+                            <h3>Krauthaker</h3>
+                            <p class="wine-name">Graševina Mitrovac</p>
+                            <p class="wine-abv-vol wine-abv-vol-white">0.75 L • 13.5 % VOL.</p>
+                            <p class="wine-price">Cijena: 14.00 €</p>
+                            <button class="button button-white" onclick="
+                            if(isLoggedIn()) incrementQuantity('Graševina Mitrovac');
+                            ">DODAJ U KOŠARICU</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="wine-box wine-box-red">
+                <div class="details">
+                    <h1>Crvena vina</h1>
+                    <p> 
+                        Crvena vina su bogata i kompleksna vina, najčešće crvenožute do tamno crvene boje, 
+                        s aromama zrelog crvenog voća poput trešnje ili maline, dodatno harmonizirano diskretnim začinskim notama 
+                        čašice ili šumskog cvijeća. Karakterizira ih duboka kiselost i tijelo koje daje osećaj 
+                        punote i ugodnosti. Okus im je pun karaktera, s blagim do snažnim tijelom te kompleksnim završetkom. 
+                        Idealno se poslužuje na sobnoj temperaturi ili rashlađeno, a izvrsno se slaže s crvenim mesom,
+                        plodovima mora, punim umacima i tjesteninom, ali i desertima od čokolade.
+                    </p>
+                </div>
+                <img style="flex: 1;" src="Images/wine-illustrations-red-removebg-preview.png">
+            </div>
+            <div class="best-sellers best-sellers-red">
+                <h2>Crvena vina iz naše ponude</h2>
+                <div class="best-sellers-grid">
+                    <div class="best-sellers-card">
+                        <img src="Images/Korlat-Cabernet-Sauvignon-2022-WEB.png">
+                        <div class="wine-description wine-description-red">
+                            <h3>Korlat</h3>
+                            <p class="wine-name">Cabernet Sauvignon 2022</p>
+                            <p class="wine-abv-vol wine-abv-vol-red">0.75 L • 14.0 % VOL.</p>
+                            <p class="wine-price">CIJENA: 16.90 € </p>
+                            <button class="button button-red" onclick="
+                            if(isLoggedIn()) incrementQuantity('Cabernet Sauvignon 2022');
+                            ">DODAJ U KOŠARICU</button>
+                        </div>
+                    </div>
+                    <div class="best-sellers-card">
+                        <img src="Images/Korlat-Syrah-2022-WEB.png">
+                        <div class="wine-description wine-description-red">
+                            <h3>Korlat</h3>
+                            <br>
+                            <p class="wine-name">Syrah 2022</p>
+                            <p class="wine-abv-vol wine-abv-vol-red">0.75 L • 14.0 % VOL.</p>
+                            <p class="wine-price">CIJENA: 16.90 € </p>
+                            <button class="button button-red" onclick="
+                            if(isLoggedIn()) incrementQuantity('Syrah 2022');
+                            ">DODAJ U KOŠARICU</button>
+                        </div>
+                    </div>
+                    <div class="best-sellers-card">
+                        <img src="Images/Korlat-Merlot-2022-WEB.png">
+                        <div class="wine-description wine-description-red">
+                            <h3>Korlat</h3>
+                            <br>
+                            <p class="wine-name">Merlot 2022</p>
+                            <p class="wine-abv-vol wine-abv-vol-red">0.75 L • 14.5 % VOL.</p>
+                            <p class="wine-price">CIJENA: 16.90 € </p>
+                            <button class="button button-red" onclick="
+                            if(isLoggedIn()) incrementQuantity('Merlot 2022');
+                            ">DODAJ U KOŠARICU</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="wine-box wine-box-rose">
+                <img style="flex: 1;" src="Images/rose-watercolor.png">
+                <div class="details">
+                    <h1>Rose</h1>
+                    <p> 
+                        Rosé vina su elegantna i osvježavajuća vina, prepoznatljiva po nijansama od nježno ružičaste do lososove boje. 
+                        Odlikuju se zavodljivim aromama svježeg crvenog voća poput jagode, maline i trešnje, često obogaćenima suptilnim 
+                        cvjetnim notama ruže ili cvijeta naranče. Karakterizira ih uravnotežena kiselost koja daje osjećaj lakoće i svježine, 
+                        uz srednje tijelo koje je pitko i ugodno. Okus je živahan i harmoničan, s čistim i osvježavajućim završetkom. Idealno se 
+                        poslužuju blago rashlađena, a izvrsno se slažu s laganim jelima,
+                         ribom, plodovima mora, salatama, bijelim mesom te laganim desertima od voća.
+                    </p>
+                </div>
+            </div>
+            <div class="best-sellers best-sellers-rose">
+                <h2>Rose vina iz naše ponude</h2>
+                <div class="best-sellers-grid">
+                    <div>
+                    </div>
+                    <div class="best-sellers-card">
+                        <img src="Images/krauthaker-rose-cuvee.png">
+                        <div class="wine-description wine-description-rose">
+                            <h3>Krauthaker</h3>
+                            <p class="wine-name">Rose Cuvee 2024</p>
+                            <p class="wine-abv-vol wine-abv-vol-rose">0.75 L • 12.5 % VOL.</p>
+                            <p class="wine-price">CIJENA: 10.59 € </p>
+                            <button class="button button-rose" onclick="
+                            if(isLoggedIn()) incrementQuantity('Rose Cuvee 2024');
+                            ">DODAJ U KOŠARICU</button>
+                        </div>
+                    </div>
+                    <div class="best-sellers-card">
+                    </div>
+                </div>
+            </div>
+            <div class="wine-box wine-box-sparkling">
+                <div class="details">
+                    <h1>Pjenušava vina</h1>
+                    <p> 
+                        Pjenušava vina su profinjena i svečana vina, prepoznatljiva
+                        po živahnim i postojanim mjehurićima te bojama koje variraju 
+                        od svijetložute do zlatne, a kod rosé pjenušaca i do nježno ružičaste.
+                        Odlikuju se svježim i izraženim aromama citrusnog voća, zelene jabuke 
+                        i kruške, često nadopunjenima notama brioša, badema ili cvjetnih tonova.
+                        Karakterizira ih naglašena svježina i živahna kiselost koja im daje eleganciju 
+                        i lakoću, uz fino i uravnoteženo tijelo. Okus je čist, osvježavajući i harmoničan,
+                        s dugim i elegantnim završetkom. Idealno se poslužuju dobro rashlađena, 
+                        a izvrsno se slažu kao aperitiv te uz plodove mora, 
+                        lagana predjela, riblja jela, sireve i profinjene deserte.
+                    </p>
+                </div>
+                <img style="flex: 1;" src="Images/wine-illustrations-sparkling-removebg-preview.png">
+            </div>
+            <div class="best-sellers best-sellers-sparkling">
+                <h2>Pjenušava vina iz naše ponude</h2>
+                <div class="best-sellers-grid">
+                    <div class="best-sellers-card">
+                        <img src="Images/gregoric-rose.png">
+                        <div class="wine-description wine-description-sparkling">
+                            <h3>Gregorić</h3>
+                            <p class="wine-name">La Pjen Rose</p>
+                            <p class="wine-abv-vol wine-abv-vol-sparkling">0.75 L • 13.0 % VOL.</p>
+                            <p class="wine-price">CIJENA: 15.00 € </p>
+                            <button class="button button-sparkling"  onclick="
+                            if(isLoggedIn()) incrementQuantity('La Pjen Rose');
+                            ">DODAJ U KOŠARICU</button>
+                        </div>
+                    </div>
+                    <div class="best-sellers-card">
+                        <img src="Images/gregoric-pjen.png">
+                        <div class="wine-description wine-description-sparkling">
+                            <h3>Gregorić</h3>
+                            <p class="wine-name">La Pjen Classic</p>
+                            <p class="wine-abv-vol wine-abv-vol-sparkling">0.75 L • 13.0 % VOL.</p>
+                            <p class="wine-price">CIJENA: 15.00 € </p>
+                            <button class="button button-sparkling" onclick="
+                            if(isLoggedIn()) incrementQuantity('La Pjen Classic');
+                            ">DODAJ U KOŠARICU</button>
+                        </div>
+                    </div>
+                    <div class="best-sellers-card">
+                        <img src="Images/krauthaker-julija.png">
+                        <div class="wine-description wine-description-sparkling">
+                            <h3>Krauthaker</h3>
+                            <p class="wine-name">Julija</p>
+                            <p class="wine-abv-vol wine-abv-vol-sparkling">0.75 L • 11.5 % VOL.</p>
+                            <p class="wine-price">CIJENA: 10.69 € </p>
+                            <button class="button button-sparkling" onclick="
+                            if(isLoggedIn()) incrementQuantity('Julija');
+                            ">DODAJ U KOŠARICU</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="wine-box wine-box-dessert">
+                <img style="flex: 1;" src="Images/wine-illustrations-sweet-removebg-preview.png">
+                <div class="details">
+                    <h1>Desertna vina</h1>
+                    <p> 
+                        Desertna vina su bogata, zavodljiva i aromatična vina, prepoznatljiva
+                        po intenzivnim bojama koje variraju od zlatno-žute i jantarne do 
+                        duboko rubinske. Odlikuju se izraženim aromama zrelog i sušenog 
+                        voća poput marelice, smokve, grožđica i meda, često upotpunjenima
+                        notama karamela, orašastih plodova, vanilije ili čokolade. Karakterizira
+                        ih prirodna slatkoća uravnotežena ugodnom kiselosti koja im daje sklad 
+                        i pitkost, uz puno i zaokruženo tijelo. Okus je raskošan i dugotrajan, 
+                        s bogatim i toplim završetkom. Idealno se poslužuju blago rashlađena, a 
+                        izvrsno se slažu s desertima, kolačima, čokoladom, plavim sirevima ili 
+                        se mogu uživati samostalno kao savršen završetak obroka.
+                    </p>
+                </div>
+            </div>
+            <div class="best-sellers best-sellers-dessert">
+                <h2>Pjenušava vina iz naše ponude</h2>
+                <div class="best-sellers-grid">
+                    <div class="best-sellers-card">
+                        <img src="Images/Korlat-Merlot-Boutique-2022-WEB.png">
+                        <div class="wine-description wine-description-dessert">
+                            <h3>Korlat</h3>
+                            <p class="wine-name">Merlot Boutique 2021</p>
+                            <p class="wine-abv-vol wine-abv-vol-dessert">0.75 L • 13.0 % VOL.</p>
+                            <p class="wine-price">CIJENA: 16.90 € </p>
+                            <button class="button button-dessert" onclick="
+                            if(isLoggedIn()) incrementQuantity('Merlot Boutique 2021');
+                            ">DODAJ U KOŠARICU</button>
+                        </div>
+                    </div>
+                    <div class="best-sellers-card">
+                        <img src="Images/krauthkaher-ipbb.png">
+                        <div class="wine-description wine-description-dessert">
+                            <h3>Krauthaker</h3>
+                            <br>
+                            <p class="wine-name">IPBB 2019</p>
+                            <p class="wine-abv-vol wine-abv-vol-dessert">0.5 L • 12.7 % VOL.</p>
+                            <p class="wine-price">CIJENA: 34.99 € </p>
+                            <button class="button button-dessert" onclick="
+                            if(isLoggedIn()) incrementQuantity('IPBB 2019');
+                            ">DODAJ U KOŠARICU</button>
+                        </div>
+                    </div>
+                    <div class="best-sellers-card">
+                        <img src="Images/grasevina-stara-berba-2019.png">
+                        <div class="wine-description wine-description-dessert">
+                            <h3>Krauthaker</h3>
+                            <p class="wine-name">Graševina Kasna Berba 2023</p>
+                            <p class="wine-abv-vol wine-abv-vol-dessert">0.75 L • 14.5 % VOL.</p>
+                            <p class="wine-price">CIJENA: 16.49 € </p>
+                            <button class="button button-dessert" onclick="
+                            if(isLoggedIn()) incrementQuantity('Graševina Kasna Berba 2023');
+                            ">DODAJ U KOŠARICU</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </main>
+        <footer class="footer">
+            <img class="footer-logo" src="Images/logo.png">
+            <a href="about-us.html" class="footer-links-caption">O nama</a>
+            <a href="sorts.html" class="footer-links-caption">Sorte</a>
+            <a href="shop.html" class="footer-links-caption">Shop</a>
+            <div class="footer-themes">
+                <p>Teme</p>
+                <a href="korlat-merlot-eko.html" style="text-decoration: none ;">Vino mjeseca</a>
+            </div>
+            <div class="footer-themes">
+                <p>Kontakt</p>
+                <a style="color: rgb(228, 225, 225);">karlo.salek@gmail.com</a>
+                <a style="color: rgb(228, 225, 225);">Karlo Šalek, 2026.</a>
+            </div>
+        </footer>
+        <script src="Data/login-data.js"></script>
+        <script src="Scripts/navbar.js"></script>
+        <script src="Scripts/cart.js"></script>
+        <script src="Scripts/shop.js"></script>
+        <script src="Scripts/sorts.js"></script>
+    </body>
+</html>

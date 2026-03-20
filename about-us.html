@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="Images/wine.png">
+        <link rel="stylesheet" href="Styles/header.css">
+        <link rel="stylesheet" href="Styles/footer.css">
+        <link rel="stylesheet" href="Styles/about-us.css">
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+        </style>
+    </head>
+    <body>
+        <nav>
+            <div class="header-left-section">
+                    <a href="index.html"><img class="logo-image" src="Images/Logo.png"></a>
+                </div>
+                <div class="header-middle-section">
+                    <a href="about-us.html"><button class="navbar-button">O nama</button></a>
+                    <a href="sorts.html"><button class="navbar-button" >Sorte</button></a>
+                    <a href="shop.html"><button class="navbar-button">Shop</button></a>
+                    <a href="kontakt.html"><button class="navbar-button">Kontakt</button></a>
+                </div>
+                <div class="header-right-section">
+                    <a class="login" href="login-page.html">Prijava</a>
+                    <img class="profile-logo" src="Images/profile-icon.png">
+                </div>
+        </nav>
+        <div class="dropdown">
+            <img src="Images/hamburger-drop-removebg-preview.png" onclick="
+                    displayDropdownMenu();
+                ">
+            <div class="content">
+            </div>
+        </div>
+        <main>
+            <div class="front-bg-div">
+                <img class="front-background" src="Images/bacve.jpg">
+                <div class="index-title-div">
+                    <p class="hero-title">O nama</p>
+                    <p class="sub-hero-title">Kako smo postali #1 vinski blog u RH</p>
+                </div>
+                <div class="content-div">
+                    <h1>Kako smo počeli</h1>
+                    <p>Nakon više godina rada u području vina, odlučili smo stvoriti platformu koja bi promovirala vinarije, vina i vinsku 
+                        kulturu. Naš cilj je bio stvoriti najbolji vinski blog u Hrvatskoj. Započeli smo kao mala grupa 
+                        vinskih entuzijasta iz Feričanaca što ne čudi s obzirom da smo odrasli u mjestu koje samo ima veliku vinogradsku tradiciju.
+                        No nismo ostali samo na području Slavonije već smo ubrzo počeli raditi i posjećivati druge vinarije diljem Hrvatske.</p>
+                    <h1>Naš cilj</h1>
+                    <p>Naš cilj je bio stvoriti najbolji vinski blog u Hrvatskoj, pružiti korisnicima najnovije informacije o vinu i vinskoj 
+                        kulturi, te promovirati vinarije koje su možda manje poznate a koje zaslužuju više pažnje.</p>
+                    
+                </div>
+            </div>
+        </main>
+        <footer class="footer">
+            <img class="footer-logo" src="Images/logo.png">
+            <a href="about-us.html" class="footer-links-caption">O nama</a>
+            <a href="sorts.html" class="footer-links-caption">Sorte</a>
+            <a href="shop.html" class="footer-links-caption">Shop</a>
+            <div class="footer-themes">
+                <p>Teme</p>
+                <a href="korlat-merlot-eko.html" style="text-decoration: none ;">Vino mjeseca</a>
+            </div>
+            <div class="footer-themes">
+                <p>Kontakt</p>
+                <a style="color: rgb(228, 225, 225);">karlo.salek@gmail.com</a>
+                <a style="color: rgb(228, 225, 225);">Karlo Šalek, 2026.</a>
+            </div>
+        </footer>
+        <script src="Data/login-data.js"></script>
+        <script src="Scripts/navbar.js"></script>
+    </body>
+</html>

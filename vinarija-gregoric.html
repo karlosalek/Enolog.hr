@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="Images/wine.png">
+        <link rel="stylesheet" href="Styles/header.css">
+        <link rel="stylesheet" href="Styles/blog-article.css">
+        <link rel="stylesheet" href="Styles/footer.css">
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+        </style>
+    </head>
+    <body>
+        <nav>
+            <div class="header-left-section">
+                    <a href="index.html"><img class="logo-image" src="Images/Logo.png" alt="Enolog.hr logo"></a>
+                </div>
+                <div class="header-middle-section">
+                    <a href="about-us.html"><button class="navbar-button">O nama</button></a>
+                    <a href="sorts.html"><button class="navbar-button" >Sorte</button></a>
+                    <a href="shop.html"><button class="navbar-button">Shop</button></a>
+                    <a href="kontakt.html"><button class="navbar-button">Kontakt</button></a>
+                </div>
+                <div class="header-right-section">
+                    <a class="login" href="login-page.html">Prijava</a>
+                    <img class="profile-logo" src="Images/profile-icon.png" alt="Profile icon">
+                </div>
+        </nav>
+        <div class="dropdown">
+            <img src="Images/hamburger-drop-removebg-preview.png" onclick="
+                    displayDropdownMenu();
+                ">
+            <div class="content">
+            </div>
+        </div>
+        <main>
+            <article class="article">
+                <span class="article-theme-tag">POSJET VINARIJI</span>
+                <h1>Posjetili smo: Dragulj pod Plešivicom, Vinarija Gregorić</h1>
+                <p class="top-description">PIŠE: <span class="author-name">VINKA VINIĆ</span> &nbsp; &nbsp; &nbsp; /&nbsp; &nbsp; &nbsp; 23. RUJNA 2021. &nbsp; &nbsp; &nbsp; / &nbsp; &nbsp; &nbsp;~2 MIN</p>
+                <p class="text"><span class="first-letter">O</span>Obitelj Gregorić živi u malom mjestu Vlaškovec, smještenom na južnim obroncima Plešivice, gdje je prezime Gregorić jedno od najstarijih prezimena 
+                                                                    ovog sela i čvrsto je vezano uz vinovu lozu i vino.
+                                                                    Uzgoj grožđa odvija se na 3 hektara vlastitih vinograda, a prerada, njega i čuvanje obavlja se u vlastitom podrumu, na gospodarstvu u Vlaškovcu.
+                                                                    Od sorti grožđa uzgajaju Portugizac, Rajnski rizling, Graševinu, Sauvignon, Pinot sivi, Plavec žuti i Kraljevinu.
+                                                                    Tradicija uzgoja vinove loze u obitelji Gregorić seže bar tri generacije unatrag. Djed Vjekoslav, otac Janko koji je sadio vinograde na Plešivici
+                                                                    u kooperaciji sa Slovinom iz Brežica i kod njih plasirao vino do 1990.
+                                                                    Tih godina na Vrjutu 350 m. nadmorske visine pod vrhom Plešivice zasadio je Janko Gregorić vinograd s plavecem žutim, graševinom i šiponom na 0.5 hektara i time započeo proširenja novih nasada. Danas je tu još oko 1000 rodnih trsova u vinogradu na velikoj strmini i
+                                                                    najvišoj točki Plešivice iznimno težak za obradu. Na Lozici je 1979. s istim sortimentom zasađena površina od 1 hektara. 
+                                                                    Osvojili su više nagrada na lokalnom natjecanju Klub prijatelja dobroga vina - 1999. najbolje ocijenjeno vino mješavina Ban. 2001. nagrada za ledenu berbu (graševina i rajnski rizling), 2014. su bili šampioni s IB rajnskog rizlinga. Na izložbe vina su počeli odlaziti već
+                                                                    od 1. Vinovite 1993. gdje su osvojili srebra za graševinu i cuvée Ban.
+                </p>
+                <p class="quote"><span class="quotation-mark">"</span>Gosti koji dolaze ovdje uvijek su iznenađeni tom jednom izvornošću i iskrenošću naših vina.
+                                Kao što vidite mi nismo industrijska vinarija. Mi smo mala obiteljska vinarija i takva će i ostati.<span class="quotation-mark">"</span>
+                </p>
+                <p class="quote-author">-Željko Gregorić</p>
+                <img style=" max-width: 100%; " src="Images/gregoric-large.jpg" alt="Željko Gregorić">        
+            </article>
+        </main>
+        <footer class="footer">
+            <img class="footer-logo" src="Images/logo.png" alt="Enolog.hr logo">
+            <a href="about-us.html" class="footer-links-caption">O nama</a>
+            <a href="sorts.html" class="footer-links-caption">Sorte</a>
+            <a href="shop.html" class="footer-links-caption">Shop</a>
+            <div class="footer-themes">
+                <p>Teme</p>
+                <a href="korlat-merlot-eko.html" style="text-decoration: none ;">Vino mjeseca</a>
+            </div>
+            <div class="footer-themes">
+                <p>Kontakt</p>
+                <a style="color: rgb(228, 225, 225);">karlo.salek@gmail.com</a>
+                <a style="color: rgb(228, 225, 225);">Karlo Šalek, 2026.</a>
+            </div>
+        </footer>
+        <script src="Data/login-data.js"></script>
+        <script src="Scripts/navbar.js"></script>
+    </body>
+</html>
