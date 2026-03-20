@@ -1,0 +1,136 @@
+main{
+    margin-top: 120px;
+    margin-bottom:0px;
+}
+
+h2{
+    text-align: center;
+    font-size: 45px;
+}
+
+.product-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.product-card{
+    position: relative;
+    height: 320px;
+    border:none;
+    display: flex;
+    margin: 10px 50px;
+    border: 1px solid black;
+}
+
+
+.best-sellers{
+    justify-items: center;
+    padding: 15px 35px 45px 35px;
+}
+
+
+.best-sellers h2{
+    justify-self: center;
+}
+
+.best-sellers-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 150px;
+}
+
+.best-sellers-card{
+    position: relative;
+    height: 320px;
+    border:none;
+    display: flex;
+}
+
+.best-sellers-card img{
+    height: 300px;
+    width: auto;
+    justify-self: center;
+    position: absolute;
+    left: -47px;
+    top: 10px;
+    z-index: 1;
+}
+
+.best-sellers-card img:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s;
+}
+
+.wine-description{
+    padding-left: 55px;
+    padding-right: 10px;
+    width: 215px;
+    background-color: #9E0031;
+    position: relative;
+}
+
+.button{
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #d10344;
+    position: absolute;
+    bottom: 60px;
+    
+}
+
+.wine-description button:hover{
+    box-shadow: 0px 0px 5px black;
+}
+
+.wine-description h3{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.wine-name{
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 5px;
+    margin-top: 0px;
+}
+
+.wine-abv-vol{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.wine-abv-vol-white{
+    color: #fff09c;
+}
+
+.wine-price{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 1250px){
+    .best-sellers-grid{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 810px){
+    .best-sellers-grid{
+        grid-template-columns: 1fr;
+    }
+}
+

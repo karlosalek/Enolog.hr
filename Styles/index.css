@@ -1,0 +1,329 @@
+main{
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+a {
+    text-decoration: none;
+    display: block;
+}
+
+.front-background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.front-bg-div {
+    position: relative;
+    width: 100%;
+    height: 100vh;  
+    overflow: hidden;
+}
+
+.index-title-div{
+    display: flex;
+    flex-direction: column;
+    position:absolute;
+    top: 1%;
+    left: 5%;
+    width: 70%;
+    font-stretch: auto;
+}
+
+.hero-title {
+    font-family: "Playfair Display", serif;
+    font-weight: 800;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.sub-hero-title {
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    font-weight: 500;
+    color: #caac00;
+}
+
+.content-div{
+    padding-left: 10%;
+    padding-right: 10%;
+    justify-content: center;
+}
+
+.main-content{
+    display: flex;
+    justify-content: space-between;
+}
+
+.wine-of-the-month{
+    max-width: 100%;
+}
+
+.large-header-title{
+    color:black;
+    font-size: 50px;
+    font-weight: bold;
+    font-family: "Playfair Display", serif;
+    align-self: flex-start;
+}
+
+.medium-header-title{
+    color:black;
+    font-size: 35px;
+    font-weight: bold;
+    font-family: "Playfair Display", serif;
+    align-self: flex-start;
+    margin-top: 80px;
+}
+
+.large-article-card{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    border: none;
+    box-shadow: 0px 0px 10px black;
+    overflow: hidden;
+    max-width: 610px;
+    max-height: 700px;
+}
+
+.medium-article-card{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    border: none;
+    box-shadow: 0px 0px 10px black;
+    max-width: 450px;
+    height: 600px;
+    
+}
+
+.article-image {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.medium-article-image{
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.article-theme-wine-month{
+    background-color: purple;
+    width: fit-content;
+    padding: 12px 20px 12px 20px;
+    font-size: 20px;
+    color: white;
+    margin-left: 10px;
+    box-shadow: 0px 0px 2px black;
+    margin-bottom: 10px;
+}
+
+.article-theme-winery-visit{
+    background-color: #8E0045;
+    width: fit-content;
+    padding: 12px 20px 12px 20px;
+    font-size: 20px;
+    color: white;
+    margin-left: 10px;
+    box-shadow: 0px 0px 2px black;
+    margin-bottom: 10px;
+}
+
+
+.article-title{
+    font: arial, helvetica, sans-serif;
+    font-weight: bold;
+    color: black;
+    font-size: 33px;
+    margin-left: 10px;
+    margin-top: 13px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.medium-article-title{
+    font: arial, helvetica, sans-serif;
+    font-weight: bold;
+    color: black;
+    font-size: 25px;
+    margin-left: 10px;
+    margin-top: 13px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.article-description{
+    font-family: arial, helvetica, sans-serif;
+    font-size: 20px;
+    color: rgb(88, 86, 86);
+    margin: 10px 10px 10px 10px;
+    overflow: hidden;
+}
+
+.medium-article-description{
+    font-family: arial, helvetica, sans-serif;
+    font-size: 16px;
+    color: rgb(88, 86, 86);
+    margin: 10px 10px 10px 10px;
+    overflow: hidden;
+    max-height: 90px;
+}
+
+.article-author-date{
+    display: flex;
+    margin-left: 10px;
+    margin-right: 15px;
+    margin-bottom: 15px;
+    align-items: center;
+    vertical-align: bottom;
+    margin-top: auto;
+}
+
+.author-profile-icon{
+    height: 55px;
+}
+
+.article-author{
+    font-size: 15px;
+    color: rgb(88, 86, 86);
+    padding: 0px 20px;
+}
+
+.article-date{
+    font-size: 15px;
+    color: rgb(88, 86, 86);
+    width: fit-content;
+    margin-left: auto;
+}
+
+.upcoming-events-title{
+    color:black;
+    font-size: 50px;
+    font-weight: bold;
+    font-family: "Playfair Display", serif;
+    margin-bottom: 50px;
+    align-self: flex-start;
+}
+
+.upcoming-events-list{
+    margin-left: 50px;
+    display: flex;
+    flex-direction: column;
+    width: 650px;
+    align-items: center;
+}
+
+.upcoming-event{
+    display: flex;
+    border: 1px solid black;
+    align-items: center;
+    height: 140px;
+    box-shadow: 0px 0px 10px black;
+    border: none;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.event-image{
+    height: 100%;
+    object-fit: cover;
+    object-position: 10%;
+    max-width: 140px;
+}
+
+.event-description{
+    padding-left: 15px;
+    height: 100%;
+    background-color:#ccc6c8;
+}
+
+.event-day-time{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(88, 86, 86);
+    margin-top: 2px;
+    margin-bottom: 15px;
+}
+
+.event-title{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 25px;
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+
+.event-description-text{
+    font-family:Arial, Helvetica, sans-serif;
+    color: rgb(88, 86, 86);
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.event-location{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-left: auto;
+}
+
+.event-list-button{
+    background-color: #600047;
+    border: none;
+    width: fit-content;
+    color: white;
+    padding: 20px 35px;
+    transition: 0.5s;
+    border-radius: 30px;
+}
+
+.event-list-button:hover{
+    cursor: pointer;
+    box-shadow: 0px 0px 10px black;
+}
+
+.news-articles-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 50px;
+    row-gap: 50px;
+}
+
+.scroll-to-top{
+    display: block;
+    margin-top: 50px;
+    justify-self: center;
+    background-color: #600047;
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+@media (max-width: 1400px){
+    .news-articles-grid{
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+}
+
+@media (max-width: 900px){
+    .main-content{
+        flex-direction: column;
+    }
+    .upcoming-events-list{
+        margin-left: 0px ;
+        max-width: 100%;
+    }
+    .news-articles-grid{
+        grid-template-columns: 1fr;
+        align-items: center;
+    }
+}
+

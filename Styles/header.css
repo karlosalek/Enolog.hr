@@ -1,0 +1,165 @@
+body{
+    margin: 0px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+p,a{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(27, 27, 27);
+}
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    background-color: #9E0031;
+    box-shadow: 0px 0px 10px black;
+    display: flex;
+    padding-left: auto;
+    padding-right: auto;
+    justify-content: center;
+    padding: 0px 32px;
+
+}
+
+.header-left-section{
+    margin-right: 32px;
+}
+
+.header-left-section:hover{
+    cursor: pointer;
+}
+
+.header-middle-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.logo-image{
+    height: 100px;
+}
+
+.navbar-button{
+    border: none;
+    background-color: #9E0031;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.navbar-button:hover{
+    cursor: pointer;
+}
+
+
+.header-right-section{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: 52px;
+}
+
+.header-right-section button{
+    border: none;
+    background-color: #c5013f;
+    padding: 5px 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+
+.profile-logo{
+    height: 70px;
+    text-decoration: none;
+}
+.profile-logo:hover{
+    cursor: pointer;
+}
+
+.login{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    
+}
+
+.login:visited{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+
+
+.dropdown{
+    display: inline-block;
+    margin-top: 30px;
+    position: fixed;
+    z-index: 2;
+}
+
+.dropdown img{
+    height: 50px;
+    background-color: #9E0031;
+    position: fixed;
+    left: 50%;
+    top: 30px
+}
+
+.content button{
+    border: none;
+    background-color: rgba(255, 255, 255, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.dropdown a{
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+.dropdown button{
+    display: block;
+}
+
+.dropdown .content{
+    position: fixed;
+    top: 104px;
+    border: none;
+    background-color: #9e0032df;
+    width: 100%;
+    height: fit-content;
+    justify-items: center;
+}
+
+@media (min-width: 810px){
+    .dropdown{
+        display:none;
+    }
+}
+
+@media (max-width: 810px){
+    .header-middle-section{
+        display: none;
+    }
+    .header-right-section{
+        display: none;
+    }
+
+    .header-left-section{
+        margin-right: 50%;
+    }
+
+}
